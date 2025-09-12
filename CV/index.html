@@ -1,109 +1,131 @@
-<!DOCTYPE html>
-<html lang="sv">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>CVpepsi</title>
-   <!--Internal styling-->
-    <style>
-        * {
-            padding: 0;
-            margin: 0
-            
-                list-style: armenian
-                 display: flex;
-                 gap: 32px;
-                 justify-content: space-between;
-                 max-width: 700px;
-                 margin: auto 
-        }
-         
-        header {
-            background-color: #3c9393;
-            padding: 16px;
+<html lang="sv"> <!--Språkattribut. sv för svenska, en för engelska-->
+<head> <!--Head innehåller information om själva webbsidan, syns dock inte på den-->
+<!--META-taggar är som etiketter på paketets utsida - de berättar OM innehållet utan att synas i själva innehållet.-->
+<meta charset="UTF-8"> <!--Teckenkodning för att kunna använda bland annat ÅÄÖ-->
+<meta name="viewport" content="width=device-width, initial-scale=1.0"> <!--Responsiv design för mobiler. Talar om för mobilen hur stor webbsidan ska visas-->
+<title>CV</title>
+<!-- Internal Styling -->
+<style>
+       * {
+           padding: 0;
+           margin: 0
+       }
+       .nav-header {
+           background-color: #5f9ea0;
+           padding: 16px;
+           display: flex;
+           justify-content: center;
+       }
+       .nav-ul {
+           list-style: none;
+           display: flex;
+           margin:0;
+           gap: 64px;
+           justify-content: space-between;
+       }
 
-            
-        }
-        }
-        
-    </style>
+      nav.nav-ul {
+            transistion: all 1s ease-in-out;
+             color: rebeccapurple 
+             
+       }
+
+       
+
+
+</style>
 </head>
-<body>
-    <header
-            class="nav-ul"
-                <li>om mig</li>
-                <li>pepsi</li>
-                <li>utbildning</li>
-                <li>Skol</li>
-                <li>arbetslivserfarenhet</li>
-                <li>Techstack</li>
-                <li>skibidimuncher</li>
-                <li>favomat</li>
-                <li>maxpepsi</li>
-                <li>fucktreesentinel</li>
-            </ul>
-        </nav>
-    <header >
-        
-        <main>
-            <section>
-                <h2>Om mig treesentinel</h2>
-                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Alias eligendi, ex perferendis molestias corrupti deleniti ducimus exercitationem voluptatibus numquam error.</p>
-            </section>
-            
-            <section>
-            <h2>utbildning träd</h2>
-            
-            <article>
-                <h4>stronk</h4>
-                <p>
-                </section>
-                <strong>trädbergs gymnasiet<strong>
-                </p>
-                
-            <header>
-
-                    
-                    
-                
-                
-                <ul>
-                    <li>skibidimuncher</li>
-                    <li>skibidimuncher</li>
-                    <li>skibidimuncher</li>
-                    <li>skibidimuncher</li>
-                </ul>
-                <section></section>
-          
-          
-          <P>Lorem ipsum dolor sit amet consectetur adipisicing elit. Molestiae, mollitia!
-              
-        </P>
-        
-        <OL>
-            <li>Lorem ipsum dolor sit amet.</li>
-            <li>Lorem ipsum dolor sit amet.</li>
-            <li>Lorem ipsum dolor sit amet.</li>
-            <li>Lorem ipsum dolor sit amet.</li>
-                        <li>Lorem ipsum dolor sit amet.</li>
-                    </OL>
-                    <article>
-                        <section>
-                            
-                            <h2>trädinfo</h2>
-                            
-                            <h4>SKJUT TRÄDSJÄVELN SNÄLLA</h4>
-
-                            <h2>DIDDY</h2>
-                        </section>
-                    </article>
-            </main>
-            <footer>
-               <a href=""
-                   
-                
-                <a href="mailto:texas.halunen@angeskola.se">skicka email</a>
+<body> <!--Här i läggs all HTML-kod som syns på webbsidan-->
+<header class="nav-header"> <!-- HEADER - är en semantisk HTML-tagg som markerar huvudet/toppen av något - kan vara hela sidan ELLER en del av sidan -->
+<nav> <!--Semantisk HTML för navigation-->
+<ul class="nav-ul">
+<li><a href="#footer">Om mig</a></li>
+<li>Utbildning</li>
+<li>Arbetslivserfarenhet</li>
+<li>Tech stack</li>
+</ul>
+</nav>
+</header>
+<main> <!--MAIN - är en semantisk HTML-tagg som används för allt huvudinnehåll på webbsidan-->
+<section class="about-me">
+<h2>Om mig</h2>
+<p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Veritatis rem, repellat ut corrupti rerum aliquid incidunt eaque perspiciatis perferendis libero.</p>
+</section>
+<section>
+<h2>Utbildning</h2>
+<article>
+        <header>
+    <h4>Frontend utveckling</h4>
+        <p>
+      <strong>Medieinstitutet</strong>
+     <time datetime="2022-10">Oktober 2022</time>
+<span>-</span>
+<time datetime="2024-06">Juni 2024</time>
+</p>
 
 
-                </body>07
 
+</header>
+<p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Inventore, dolorum.</p>
+<ol>
+<li>Lorem ipsum dolor sit amet.</li>
+<li>Lorem ipsum dolor sit amet.</li>
+<li>Lorem ipsum dolor sit amet.</li>
+<li>Lorem ipsum dolor sit amet.</li>
+</ol>
+</article>
+</section>
+<section>
+<h2>Arbetslivserfarenhet</h2>
+<article>
+<header>
+
+
+
+    <h4>Lärare</h4>
+<p>
+<strong>Bobergsgymnasiet</strong>
+<time datetime="2025-08">Augusti 2025</time>
+<span>-</span>
+<time datetime="2025-12">December 2025</time>
+</p>
+</header>
+<p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Inventore, dolorum.</p>
+<ol>
+<li>Lorem ipsum dolor sit amet.</li>
+<li>Lorem ipsum dolor sit amet.</li>
+<li>Lorem ipsum dolor sit amet.</li>
+<li>Lorem ipsum dolor sit amet.</li>
+</ol>
+</article>
+
+
+
+</section>
+<section>
+<h2>Tech stack</h2>
+<div>
+<h4>Programmeringsspråk</h4>
+<ul>
+<li>HTML</li>
+<li>CSS</li>
+<li>JavaScript</li>
+<li>TypeScript</li>
+</ul>
+
+<p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Inventore, dolorum.</p>
+<ol>
+<li>Lorem ipsum dolor sit amet.</li>
+<li>Lorem ipsum dolor sit amet.</li>
+<li>Lorem ipsum dolor sit amet.</li>
+<li>Lorem ipsum dolor sit amet.</li>
+</ol>
+</div>
+</section>
+</main>
+<footer id="footer">
+<a href="tel:+46700001122">070 000 11 22</a>
+<a href="mailto:melvinkempe@hotmail.com">Skicka email</a>
+</footer>
+</body>
+</html>
