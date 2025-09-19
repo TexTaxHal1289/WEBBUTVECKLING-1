@@ -1,0 +1,110 @@
+* {
+    padding: 0;
+    margin: 0
+}
+
+.nav-header {
+    background-color: #5f9ea0;
+    padding: 16px;
+    display: flex;
+    justify-content: center;
+}
+
+.nav-ul {
+    list-style: none;
+    display: flex;
+    gap: 64px;
+    justify-content: space-between;
+}
+
+a {
+    transition: all 0.2s ease-in-out;
+    text-decoration: none;
+    color: #f7f7f7;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+a:hover {
+    transition: all 0.2s ease-in-out;
+    color: #000;
+    text-decoration: underline;
+}
+
+main {
+   background-color: rgb(225, 225, 225); 
+   display: flex;
+   flex-direction: column;
+   gap: 64px;
+   padding: 64px;
+}
+
+.about-me {
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    background-color: aquamarine;
+    padding: 64px;
+}
+.education {
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    background-color: aquamarine;
+    padding: 64px;
+}
+article {
+display: flex;
+flex-direction: column;
+gap: 8px;
+}
+.article-header {
+display: flex;
+flex-direction: column;
+gap: 2px;
+font-family: Arial, Helvetica, sans-serif;
+}
+ol {
+list-style: none;
+line-height: 24px;
+flex-direction: column;
+gap: 8px;
+}
+
+.work {
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    background-color: aquamarine;
+    padding: 64px;
+}
+.techstack {
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    background-color: aquamarine;
+    padding: 64px;
+         }
+
+        .techstacks-ul {
+      
+         
+            8px 14px;
+             20px 16px 4px 24px;                
+             }
+
+             footer {
+                background-color: #5f9ea0;
+                padding: 64px;
+                display: flex;
+                flex-direction: column
+                gap: 16px;
+                align-items: center;
+            }
+
+         
+
+
